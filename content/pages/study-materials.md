@@ -36,7 +36,7 @@ Introductory questionnaire ({{% resource_link "ca7ab77d-5214-5fd9-cbff-a2f67f761
 
 Concept quiz ({{% resource_link "6f5063fc-562d-919e-4005-ac2c983eefb7" "PDF" %}})
 
-Slocum, Alexander H. "Design Is A Passionate Process." Chapter 1 in *Fundamentals of Design*. ([PDF](http://web.mit.edu/2.75/fundamentals/FUNdaMENTALs%20Book%20pdf/FUNdaMENTALs%20Topic%201.PDF))
+Slocum, Alexander H. "Design Is A Passionate Process." Chapter 1 in *Fundamentals of Design*. ({{% resource_link "0b57fa39-54aa-44e5-90b7-fae41ee9764f" "PDF" %}})
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 2
@@ -93,7 +93,7 @@ Guest lecturer: Prof. Steven Leeb
 {{< tdclose >}}{{< tdopen >}}
 Gears & linkages ({{% resource_link "e8c25391-a19f-4a1e-f3c4-27017307f509" "PDF ‑ 1.7MB" %}})
 {{< tdclose >}}{{< tdopen >}}
-[Laboratory for Electromagnetic and Electronic Systems](http://www.rle.mit.edu/laboratory-for-electromagnetic-and-electronic-systems/), RLE, MIT Electrical Engineering & Computer Science
+{{% resource_link "f8013b0a-d465-47bb-b943-331971576a76" "Laboratory for Electromagnetic and Electronic Systems" %}}, RLE, MIT Electrical Engineering & Computer Science
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 8
 {{< tdclose >}}{{< tdopen >}}
@@ -143,7 +143,7 @@ Lab ({{% resource_link "bef9dda7-06b3-8768-1aa8-91944540abbd" "PDF ‑ 2.0MB" 
 [Photos](#killian)
 
 {{< tdclose >}}{{< tdopen >}}
-[Man Vehicle Lab](http://mvl.mit.edu/), MIT Aeronautics & Astronautics
+{{% resource_link "23416dc4-7e19-4bf8-b1e2-17b706fa2097" "Man Vehicle Lab" %}}, MIT Aeronautics & Astronautics
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 12
 {{< tdclose >}}{{< tdopen >}}
@@ -218,13 +218,13 @@ Engineering at MIT: choice of majors
  
 {{< tdclose >}}{{< tdopen >}}
 
-[MIT Freshmen: Choosing Your Major](http://mitadmissions.org/blogs/entry/choosing_a_major)
+{{% resource_link "bd0d5645-3cd2-4166-8a47-6b92cd556fac" "MIT Freshmen: Choosing Your Major" %}}
 
-[MIT Mechanical Engineering](http://meche.mit.edu/)
+{{% resource_link "df222cc3-387f-460e-9876-f1fe1aa412c2" "MIT Mechanical Engineering" %}}
 
-[MIT Ocean Engineering](http://oe.mit.edu/)
+{{% resource_link "ff9a5f28-89c1-4436-8c40-1769f00c504c" "MIT Ocean Engineering" %}}
 
-[MIT Aeronautics and Astronautics](http://web.mit.edu/aeroastro/about/index.html)
+{{% resource_link "c51a43f3-6e70-4da2-b2c0-9cd3fe7d8577" "MIT Aeronautics and Astronautics" %}}
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 21
@@ -241,7 +241,7 @@ Guest lecturer: Prof. Steve Dubowsky, mobile robots
 {{< tdclose >}}{{< tdopen >}}
  
 {{< tdclose >}}{{< tdopen >}}
-[Field and Space Robotics Laboratory](https://ilp.mit.edu/node/36640), MIT Mechanical Engineering
+{{% resource_link "1c9111fd-b0f8-45ed-aca3-510684a9148c" "Field and Space Robotics Laboratory" %}}, MIT Mechanical Engineering
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 23
 {{< tdclose >}}{{< tdopen >}}
@@ -249,7 +249,7 @@ Guest lecturer: Prof. Sangbae Kim, bio-inspired design
 {{< tdclose >}}{{< tdopen >}}
  
 {{< tdclose >}}{{< tdopen >}}
-[Biomimetic Robotics Lab](http://web.mit.edu/sangbae/www/), MIT Mechanical Engineering
+{{% resource_link "acc1beef-747e-4828-8afd-4393e2a31766" "Biomimetic Robotics Lab" %}}, MIT Mechanical Engineering
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 24
 {{< tdclose >}}{{< tdopen >}}
@@ -258,9 +258,9 @@ Engineering after MIT: grad school, consulting, FE exam, professional engineers 
  
 {{< tdclose >}}{{< tdopen >}}
 
-[NCEES Fundamentals of Engineering Exams](https://www.asce.org/education-and-events/explore-education/fe-exam)
+{{% resource_link "a73612ba-93be-438a-9e0a-c41c8beba249" "NCEES Fundamentals of Engineering Exams" %}}
 
-ASME Ethics Code ([PDF](http://rotorlab.tamu.edu/me489/README/ASME%20Policies%2015_7_8_9.pdf))
+ASME Ethics Code ({{% resource_link "0715783d-f16e-41b1-abdf-cd4da094c707" "PDF" %}})
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 25
@@ -269,7 +269,7 @@ Guest lecturer: Dr. Sheri White, underwater exploration
 {{< tdclose >}}{{< tdopen >}}
  
 {{< tdclose >}}{{< tdopen >}}
-[Dr. White's research](https://www.whoi.edu/oceanus/featured-researcher/sheri-white/), Woods Hole Oceanographic Institution
+{{% resource_link "2b026823-06f2-445b-966d-a7c6727e8f81" "Dr. White's research" %}}, Woods Hole Oceanographic Institution
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 26
 {{< tdclose >}}{{< tdopen >}}
@@ -277,7 +277,7 @@ Guest lecturer: Prof. Jeff Hoffman, aerospace engineering design
 {{< tdclose >}}{{< tdopen >}}
  
 {{< tdclose >}}{{< tdopen >}}
-[Massachusetts Space Grant Consortium](http://web.mit.edu/masgc/www/index.shtml), MIT Aeronautics & Astronautics
+{{% resource_link "2d5208d7-698a-4844-8110-43a4d1234cf4" "Massachusetts Space Grant Consortium" %}}, MIT Aeronautics & Astronautics
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 27
 {{< tdclose >}}{{< tdopen >}}
