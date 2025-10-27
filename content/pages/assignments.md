@@ -2,8 +2,6 @@
 content_type: page
 description: This section contains the writing assignments and oral presentation required
   for the course.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 ocw_type: CourseSection
@@ -37,23 +35,23 @@ Kent, Adrian. "A Critical Look at Risk Assessments for Global Catastrophes." _Ri
 
 Calogero, Francesco. "Might A Laboratory Experiment Destroy Planet Earth?" _Interdisciplinary Science Reviews_ 25 (2000): 191-202.
 
-Overbye, Dennis. "[Gauging a Collider's Odds of Creating a Black Hole](http://www.nytimes.com/2008/04/15/science/15risk.html)." _New York Times_, April 15, 2008.
+Overbye, Dennis. "{{% resource_link "a9b8abe8-6c6a-401d-ba8a-ac6ee56ff217" "Gauging a Collider's Odds of Creating a Black Hole" %}}." _New York Times_, April 15, 2008.
 
 ### Optional Readings
 
-Jaffe, R. L., et al. "Review of Speculative 'Disaster Scenarios' at RHIC." _Reviews of Modern Physics_ 72 (2000): 1125-1140. [arxiv:hep-ph/9910333v3](http://arxiv.org/abs/hep-ph/9910333v3)
+Jaffe, R. L., et al. "Review of Speculative 'Disaster Scenarios' at RHIC." _Reviews of Modern Physics_ 72 (2000): 1125-1140. {{% resource_link "335f226c-e18c-40b2-84eb-af78edd3e011" "arxiv:hep-ph/9910333v3" %}}
 
-Johnson, George. "[Physicists Strive to Build a Black Hole](http://www.nytimes.com/2001/09/11/science/physicists-strive-to-build-a-black-hole.html)." _New York Times_, September 11, 2001.
+Johnson, George. "{{% resource_link "d56e412a-32ad-4d55-9524-3ec8193454a5" "Physicists Strive to Build a Black Hole" %}}." _New York Times_, September 11, 2001.
 
-Overbye, Dennis. "[Asking a Judge to Save the World, and Maybe a Whole Lot More](http://www.nytimes.com/2008/03/29/science/29collider.html)." _New York Times_, March 29, 2008.
+Overbye, Dennis. "{{% resource_link "b490ad6a-7532-48bc-ab35-0dafea81d0a6" "Asking a Judge to Save the World, and Maybe a Whole Lot More" %}}." _New York Times_, March 29, 2008.
 
-Nizza, Mike. "[Hawking Anticipates Collider's Start](http://thelede.blogs.nytimes.com/2008/09/09/hawking-anticipates-colliders-start/)." _New York Times_, September 9, 2008.
+Nizza, Mike. "{{% resource_link "a1b2a1fc-d5ed-4119-aca6-f50c9059d76b" "Hawking Anticipates Collider's Start" %}}." _New York Times_, September 9, 2008.
 
-Overbye, Dennis. "[A Giant Takes On Physics' Biggest Questions](http://www.nytimes.com/2007/05/15/science/15cern.html)." _New York Times_, May 15, 2005.
+Overbye, Dennis. "{{% resource_link "b46481fd-3666-484e-916a-74d34891e280" "A Giant Takes On Physics' Biggest Questions" %}}." _New York Times_, May 15, 2005.
 
-Dar, Arnon, A. De Rújula, and Ulrich Heinz. "Will Relativistic Heavy Ion Colliders Destroy Our Planet?" _Physical Review Letters B_ 470 (1999): 142-148. [arXiv:hep-ph/9910471v1](http://arxiv.org/abs/hep-ph/9910471v1)
+Dar, Arnon, A. De Rújula, and Ulrich Heinz. "Will Relativistic Heavy Ion Colliders Destroy Our Planet?" _Physical Review Letters B_ 470 (1999): 142-148. {{% resource_link "5f5c143d-d560-44d8-8894-e830fce13cd9" "arXiv:hep-ph/9910471v1" %}}
 
-AssociatedPress. "[Particle Collider Fires, No Black Holes Form](http://www.youtube.com/watch?v=bLf6Yc4gdNY)." September 10, 2008. YouTube. Accessed August 3, 2009.
+AssociatedPress. "{{% resource_link "c3fe5d94-b4d3-406c-9f91-22ced840fe73" "Particle Collider Fires, No Black Holes Form" %}}." September 10, 2008. YouTube. Accessed August 3, 2009.
 
 Oral Presentation
 -----------------

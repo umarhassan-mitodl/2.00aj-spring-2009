@@ -3,8 +3,6 @@ content_type: page
 description: This section provides information a project to design and construct a
   remotely operated vehicle that can be used underwater for exploration with video
   capabilities and sensors for measuring environmental data.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 ocw_type: CourseSection

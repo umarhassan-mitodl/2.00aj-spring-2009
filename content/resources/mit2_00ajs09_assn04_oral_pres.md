@@ -8,8 +8,6 @@ description: 'This resource contains inforamtion about an advantage of using sli
 file: /courses/2-00aj-exploring-sea-space-earth-fundamentals-of-engineering-design-spring-2009/f0523f095e4921c546701d13f34c2710_MIT2_00AJs09_assn04_oral_pres.pdf
 file_size: 691496
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

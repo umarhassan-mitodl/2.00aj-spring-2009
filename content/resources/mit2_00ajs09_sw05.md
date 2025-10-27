@@ -5,8 +5,6 @@ description: This resource contains information about the initial design, testin
 file: /courses/2-00aj-exploring-sea-space-earth-fundamentals-of-engineering-design-spring-2009/121104e4751d3a835483033e8b90a706_MIT2_00AJs09_sw05.pdf
 file_size: 805670
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

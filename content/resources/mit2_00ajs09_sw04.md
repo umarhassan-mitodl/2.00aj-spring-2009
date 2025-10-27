@@ -5,8 +5,6 @@ description: This resource contains information about design, performance analys
 file: /courses/2-00aj-exploring-sea-space-earth-fundamentals-of-engineering-design-spring-2009/0639d801ae55ac073f1448f4c97650dc_MIT2_00AJs09_sw04.pdf
 file_size: 2420735
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

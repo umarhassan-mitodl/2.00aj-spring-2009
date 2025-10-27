@@ -5,8 +5,6 @@ description: This resource contains information about the design process, failur
 file: /courses/2-00aj-exploring-sea-space-earth-fundamentals-of-engineering-design-spring-2009/db98c534427cdaf9e07f76be20a10f52_MIT2_00AJs09_sw01.pdf
 file_size: 480087
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

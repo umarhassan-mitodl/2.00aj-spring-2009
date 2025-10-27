@@ -7,8 +7,6 @@ description: 'This resource contains information about goal of this module is to
 file: /courses/2-00aj-exploring-sea-space-earth-fundamentals-of-engineering-design-spring-2009/5c5d0a4b6895a3266f78c7d438a66f8a_MIT2_00AJs09_lab02.pdf
 file_size: 871370
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Laboratory Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
